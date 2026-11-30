@@ -1,5 +1,7 @@
 # wayid-verify
 
+> **WayID was discontinued on 30 November 2026.** The service is shut down and this repository is kept for reference only.
+
 Verify the **WayID** of an AI agent at your gateway, reverse proxy, or API backend.
 
 WayID is provenance and trust infrastructure for AI agents — it binds a verified human or business
